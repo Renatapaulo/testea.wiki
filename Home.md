@@ -1,0 +1,1 @@
+A Interface deve estar mais bem definida, com menos cliques, ou seja, caminho mais curto para execução.
